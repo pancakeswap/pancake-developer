@@ -344,17 +344,6 @@ export default defineConfig({
             text: "IFO",
             link: "/contracts/ifo",
           },
-          {
-            text: "Lottery",
-            collapsed: true,
-            items: [
-              { text: "Overview", link: "/contracts/lottery-v2" },
-              {
-                text: "Contract",
-                link: "/contracts/lottery-v2/lottery-contract",
-              },
-            ],
-          },
         ],
       },
 
@@ -384,6 +373,17 @@ export default defineConfig({
           {
             text: "Affiliate Program",
             link: "/contracts/affiliate-program/overview",
+          },
+          {
+            text: "Lottery",
+            collapsed: true,
+            items: [
+              { text: "Overview", link: "/contracts/lottery-v2" },
+              {
+                text: "Contract",
+                link: "/contracts/lottery-v2/lottery-contract",
+              },
+            ],
           },
         ],
       },
